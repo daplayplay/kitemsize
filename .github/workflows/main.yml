@@ -10,9 +10,15 @@ jobs:
         with:
           java-version: '21'
           distribution: 'temurin'
-      - run: chmod +x ./gradlew
-      - run: ./gradlew build
+      - name: Unpack project
+        run: unzip -q "$(ls *.zip | head -n1)"
+      - name: Build
+        working-directory: kitemsize
+        run: |
+          chmod +x gradlew
+          ./gradlew build
       - uses: actions/upload-artifact@v4
         with:
           name: kitemsize-mod
-          path: build/libs/*.jar
+          path: kitemsize/build/libs/*.jar
+        
