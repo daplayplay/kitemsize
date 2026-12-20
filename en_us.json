@@ -1,0 +1,15 @@
+{
+	"key.kitemsize.open": "Open item size menu",
+	"key.category.kitemsize.main": "K Item Size",
+	"kitemsize.title": "Dropped item size",
+	"kitemsize.search.hint": "Search item...",
+	"kitemsize.search": "Search",
+	"kitemsize.selected": "Selected item:",
+	"kitemsize.none": "Pick an item on the left",
+	"kitemsize.size": "Size: x%s",
+	"kitemsize.reset": "Reset this item",
+	"kitemsize.reset_all": "Reset all",
+	"kitemsize.done": "Done",
+	"kitemsize.found": "Items: %s",
+	"kitemsize.info": "Size from x1 to x5. Only applies to items lying on the ground (client-side, visual only)."
+}

@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "dev.kitemsize.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"EntityRenderStateMixin",
+		"EntityRendererMixin",
+		"EntityRenderDispatcherMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

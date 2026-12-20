@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "kitemsize",
+	"version": "${version}",
+	"name": "K Item Size",
+	"description": "Press K to open a menu and make any dropped item bigger (x1 - x5).",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"icon": "assets/kitemsize/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.kitemsize.KItemSizeClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "kitemsize.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

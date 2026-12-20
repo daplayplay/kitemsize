@@ -1,0 +1,15 @@
+{
+	"key.kitemsize.open": "Открыть меню размера предметов",
+	"key.category.kitemsize.main": "K Item Size",
+	"kitemsize.title": "Размер выброшенных предметов",
+	"kitemsize.search.hint": "Поиск предмета...",
+	"kitemsize.search": "Поиск",
+	"kitemsize.selected": "Выбранный предмет:",
+	"kitemsize.none": "Выберите предмет слева",
+	"kitemsize.size": "Размер: x%s",
+	"kitemsize.reset": "Сбросить предмет",
+	"kitemsize.reset_all": "Сбросить все",
+	"kitemsize.done": "Готово",
+	"kitemsize.found": "Предметов: %s",
+	"kitemsize.info": "Размер от x1 до x5. Действует только на предметы, лежащие на земле (только у вас на экране, визуально)."
+}
